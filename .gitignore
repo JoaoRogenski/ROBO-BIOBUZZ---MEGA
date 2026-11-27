@@ -1,0 +1,14 @@
+# gerado por tools/encrypt.mjs
+*.glb
+!xr-profiles/**/*.glb
+*.gltf
+*.step
+*.stp
+/robot.glb
+/robot.parts.json
+/arena.glb
+/arena.colliders.json
+.auth.local
+.env*
+node_modules/
+.DS_Store
