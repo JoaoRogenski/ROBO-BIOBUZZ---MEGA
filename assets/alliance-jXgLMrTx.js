@@ -1,0 +1,1 @@
+export{t as START_POSES}from"./alliance-BJPSvwxo.js";
